@@ -1,0 +1,3 @@
+C:/Users/ondra/Documents/Skola/pcc-project-main/build/CMakeFiles/semestralka.dir
+C:/Users/ondra/Documents/Skola/pcc-project-main/build/CMakeFiles/edit_cache.dir
+C:/Users/ondra/Documents/Skola/pcc-project-main/build/CMakeFiles/rebuild_cache.dir
